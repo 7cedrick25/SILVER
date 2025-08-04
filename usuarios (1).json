@@ -1,0 +1,18 @@
+{
+  "admin": {
+    "password": "1234",
+    "role": "admin"
+  },
+  "usuario1": {
+    "password": "clave1",
+    "role": "usuario"
+  },
+  "usuario2": {
+    "password": "clave2",
+    "role": "usuario"
+  },
+  "jefe_mina": {
+    "password": "mina2025",
+    "role": "usuario"
+  }
+}
